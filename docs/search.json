@@ -2,8 +2,15 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "rowanharrisstoertz",
+    "title": "Rowan Harris-Stoertz",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Graduate Student in Bioinformatics\n\nEducation\n\nUniversity of Toronto (2022-2026)\nUniversity of British Columbia (2026-present)"
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Courses",
+    "section": "",
+    "text": "Courses I’ve taken at UBC:\n\nSTAT 545A\nSTAT 545B\nCPSC 545\nBIOF 501"
   }
 ]
