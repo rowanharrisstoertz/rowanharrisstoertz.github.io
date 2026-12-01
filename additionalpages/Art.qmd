@@ -1,0 +1,6 @@
+---
+title: "Art"
+format: html
+---
+
+this is my art page

@@ -7,6 +7,26 @@
     "text": "Graduate Student in Bioinformatics\n\nEducation\n\nUniversity of Toronto (2022-2026)\nUniversity of British Columbia (2026-present)"
   },
   {
+    "objectID": "additionalpages/Reading.html",
+    "href": "additionalpages/Reading.html",
+    "title": "Reading",
+    "section": "",
+    "text": "this is my reading page",
+    "crumbs": [
+      "Reading"
+    ]
+  },
+  {
+    "objectID": "additionalpages/Art.html",
+    "href": "additionalpages/Art.html",
+    "title": "Art",
+    "section": "",
+    "text": "this is my art page",
+    "crumbs": [
+      "Art"
+    ]
+  },
+  {
     "objectID": "courses.html",
     "href": "courses.html",
     "title": "Courses",

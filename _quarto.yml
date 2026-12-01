@@ -3,12 +3,28 @@ project:
   output-dir: docs
 
 website:
-  title: "rowanharrisstoertz"
+  title: "Welcome!"
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
-        text: Home
+        text: " "
+        icon: house-door-fill
       - courses.qmd
+      - sidebar:hobbies
+      
+      
+      
+  sidebar:
+    - id: hobbies
+      title: "Hobbies"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents: 
+        - additionalpages/Art.qmd
+        - additionalpages/Reading.qmd
 
 format:
   html:
@@ -17,6 +33,8 @@ format:
       - brand
     css: styles.css
     toc: true
+    
+
 
 
 
